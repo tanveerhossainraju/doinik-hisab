@@ -15,6 +15,6 @@
 - **বাংলা / English টগল** ও **১০০% অফলাইন** (কোনো ইন্টারনেট বা লগইন লাগে না, কোনো ডেটা ফোনের বাইরে যায় না)।
 
 ## ডাউনলোড ও ইনস্টল
-1. [Releases](https://github.com/tanveerhossainraju/doinik-hisab/releases/latest) থেকে **`Doinik_Hisab.apk`** ডাউনলোড করুন।
+1. সরাসরি ডাউনলোড করুন: **[Doinik_Hisab.apk (47.5 MB)](https://raw.githubusercontent.com/tanveerhossainraju/doinik-hisab/apk/Doinik_Hisab.apk)**
 2. ফোনে ডাউনলোড হওয়া `.apk` ফাইলটিতে ট্যাপ করুন *(দরকার হলে **Settings → Install unknown apps** চালু করুন)*।
 3. **Install** চেপে ব্যবহার শুরু করুন!
